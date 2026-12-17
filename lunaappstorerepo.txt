@@ -1,1 +1,3 @@
 asherlagarde/debugapps
+fdroid:https://f-droid.org/repo
+fdroid:https://apt.izzysoft.de/fdroid/repo
